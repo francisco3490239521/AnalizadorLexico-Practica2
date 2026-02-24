@@ -1,0 +1,17 @@
+Tokens línea 1: ID(Hola) ID(ingeniero)
+Tokens línea 2: PR(int) ID(x) DELIM(;)
+Línea 2: DECLARACIÓN válida
+Tokens línea 3: PR(int) ID(y) DELIM(;)
+Línea 3: DECLARACIÓN válida
+Tokens línea 4: ID(x) ASIG(=) NUM(10) DELIM(;)
+Línea 4: ASIGNACIÓN válida
+Tokens línea 5: ID(y) ASIG(=) ID(x) DELIM(;)
+Línea 5: ASIGNACIÓN válida
+Tokens línea 6: ID(z) ASIG(=) NUM(4) DELIM(;)
+Error semántico en línea 6: identificador 'z' no declarado
+Error léxico en línea 7, columna 6: identificador mal formado
+Tokens línea 7: PR(int)
+
+Tabla de símbolos:
+x int línea 2
+y int línea 3

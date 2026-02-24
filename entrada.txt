@@ -1,0 +1,9 @@
+Hola ingeniero
+int x;
+int y;
+x = 10;
+y = x;
+z = 4;
+int 3a;
+
+	
